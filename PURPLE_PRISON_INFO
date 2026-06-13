@@ -1,0 +1,78 @@
+ORE SECTION
+Command(/warp(Any letter of the English Lexicon/Alphabet))
+=================================================================================
+Key
+=================================================================================
+Cob = Coblstone
+S = Stone
+C = Coal
+I = Iron
+R = Redstone
+G - Gold
+D = Diamond
+E = Emerald
+CB = Coal Block
+* = specific info(Read on down to find)
+> = majority amount of ore(Example(G>R))
+< = oppisite of (>)(Example(R<G))
+- = Equal amount of ore(Example(R-G))
+/ = Like (>) but to a lesser extent also MUST used with (-) also must be used before the name of the ore(Example(G|-R))
+\ = Just (/) but instead of a lesser extent is a greater extent
+=================================================================================
+
+MINES FOR SPECIFIC ORES
+
+=================================================================================
+MINE A*(S-Cob)
+MINE E (C)
+MINE I (R)
+MINE M (I)
+MINE Q (G)
+MINE U (D)
+MINE Y (E)
+MINE Z*(CB)
+=================================================================================
+
+ALL MINES IN LEXICON ORDER
+
+=================================================================================
+MINE A*(S-Cob)
+MINE B*(S\Cob>c)
+MINE C*(S\Cob\C>)
+MINE D (C>Cob)
+MINE E (C)
+MINE F (C>R)
+MINE G (C-R)
+MINE H (C<R)
+MINE I (R)
+MINE J (R>I)
+MINE K (R-I)
+MINE L (R<I)
+MINE M (I)
+MINE N (I>G)
+MINE O (I-G)
+MINE P (I<G)
+MINE Q (G)
+MINE R (G>D)
+MINE S (G-D)
+MINE T (G<D)
+MINE U (D)
+MINE V (D>E)
+MINE W (D-E)
+MINE X (D<E)
+MINE Y (E)
+MINE Z*(E>CB)
+=================================================================================
+
+SPECIFIC INFO
+
+=================================================================================
+MINE A *
+Stone can only be abtained with silk touch
+MINE B *
+Stone can only be abtained with silk touch
+MINE C *
+Stone can only be abtained with silk touch
+MINE Z *
+This mine is the only mine with Coal Blocks and it is a lesser than the emerald ore blocks around it.
+=================================================================================
